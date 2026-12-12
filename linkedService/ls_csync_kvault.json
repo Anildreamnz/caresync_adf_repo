@@ -1,0 +1,10 @@
+{
+	"name": "ls_csync_kvault",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://csynckv.vault.azure.net/"
+		}
+	}
+}
