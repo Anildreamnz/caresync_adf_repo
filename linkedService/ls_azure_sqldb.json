@@ -1,0 +1,23 @@
+{
+	"name": "ls_azure_sqldb",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "csyncsqlserver.database.windows.net",
+			"database": "csyncdb",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "dk-csync",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "ls_csync_kvault",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "azure-sqldb-pwd"
+			}
+		}
+	}
+}
