@@ -1,0 +1,12 @@
+{
+	"name": "ds_lkp_src",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_azure_sqldb",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	}
+}
