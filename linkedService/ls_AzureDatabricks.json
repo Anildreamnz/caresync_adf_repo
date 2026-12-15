@@ -1,0 +1,19 @@
+{
+	"name": "ls_AzureDatabricks",
+	"properties": {
+		"annotations": [],
+		"type": "AzureDatabricksDeltaLake",
+		"typeProperties": {
+			"domain": "https://adb-7405618630920097.17.azuredatabricks.net",
+			"clusterId": "1213-083212-ehaijvlr",
+			"accessToken": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "ls_csync_kvault",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "adb-token"
+			}
+		}
+	}
+}
