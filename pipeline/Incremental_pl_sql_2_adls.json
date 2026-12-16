@@ -124,7 +124,13 @@
 				"outputs": [
 					{
 						"referenceName": "ds_target_adls",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"filename": {
+								"value": "@pipeline().parameters.table_name",
+								"type": "Expression"
+							}
+						}
 					}
 				]
 			},
@@ -172,6 +178,12 @@
 				}
 			}
 		],
+		"parameters": {
+			"table_name": {
+				"type": "string",
+				"defaultValue": "Employees"
+			}
+		},
 		"folder": {
 			"name": "Basic_pipelines"
 		},
