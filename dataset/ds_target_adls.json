@@ -8,6 +8,9 @@
 		"parameters": {
 			"filename": {
 				"type": "string"
+			},
+			"table_name": {
+				"type": "string"
 			}
 		},
 		"annotations": [],
@@ -16,10 +19,10 @@
 			"location": {
 				"type": "AzureBlobFSLocation",
 				"fileName": {
-					"value": "@concat(\n    'Employees_',\n    formatDateTime(utcNow(),'yyyyMMdd_HHmmss'),\n    '.csv'\n)",
+					"value": "@concat(\n    dataset().table_name,\n    '_',\n    formatDateTime(utcNow(),'yyyyMMdd_HHmmss'),\n    '.csv'\n)",
 					"type": "Expression"
 				},
-				"folderPath": "basics",
+				"folderPath": "bronze",
 				"fileSystem": "landing"
 			},
 			"columnDelimiter": ",",
